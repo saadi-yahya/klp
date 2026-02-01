@@ -1,0 +1,5 @@
+{
+  "name": "Galerie",
+  "description": "A sophisticated React-based image gallery featuring local device uploads, a functional trash system (Corbeille), local persistence, and a responsive glassmorphic UI.",
+  "requestFramePermissions": []
+}
